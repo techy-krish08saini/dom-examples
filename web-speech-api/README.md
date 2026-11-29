@@ -33,3 +33,14 @@ Press the button to load an audio file, run speech recognition on it, and output
 [Run synthesis demo live](https://mdn.github.io/dom-examples/web-speech-api/speak-easy-synthesis/)
 
 Type words in the input then submit the form to hear it spoken. You can also select the different voices available on the system, and alter the rate and pitch.
+## Keyboard accessibility test
+
+The main Web Speech API demo index includes a skip-to-main-content link for keyboard users.
+
+To run the automated keyboard accessibility test from the repository root:
+
+```bash
+npm install
+npx playwright install chromium
+node tests/course/r55-t041.mjs
+```
